@@ -1,0 +1,21 @@
+product_id,product_name,category,subcategory,unit_price,cost_price,supplier_country,stock_quantity,rating
+P001,Laptop Pro 15,Electronics,Laptops,1299.99,780.00,China,45,4.5
+P002,Wireless Mouse,Electronics,Accessories,45.99,18.00,China,320,4.2
+P003,Office Chair Ergonomic,Furniture,Chairs,349.99,175.00,Germany,28,4.7
+P004,Python Programming Book,Books,Tech,39.99,12.00,USA,150,4.8
+P005,Standing Desk,Furniture,Desks,649.99,310.00,Poland,15,4.6
+P006,4K Monitor 27inch,Electronics,Monitors,799.99,420.00,South Korea,33,4.4
+P007,Mechanical Keyboard,Electronics,Accessories,129.99,55.00,China,88,4.6
+P008,Data Science Course,Digital,Online Courses,199.99,0.00,USA,999,4.9
+P009,Noise Cancelling Headphones,Electronics,Audio,249.99,110.00,Japan,62,4.3
+P010,Desk Lamp LED,Furniture,Lighting,79.99,32.00,China,105,4.1
+P011,USB-C Hub 7-port,Electronics,Accessories,59.99,22.00,China,200,4.0
+P012,Machine Learning Book,Books,Tech,49.99,15.00,USA,95,4.7
+P013,Webcam HD 1080p,Electronics,Accessories,89.99,35.00,China,145,4.2
+P014,Yoga Mat Premium,Sports,Fitness,59.99,20.00,India,180,4.5
+P015,Coffee Maker Barista,Kitchen,Appliances,199.99,85.00,Italy,40,4.6
+P016,SQL Masterclass Course,Digital,Online Courses,149.99,0.00,USA,999,4.8
+P017,Air Purifier Smart,Appliances,Air Quality,299.99,130.00,South Korea,22,4.4
+P018,Notebook Premium Set,Stationery,Writing,24.99,8.00,Germany,400,4.3
+P019,Fitness Tracker Watch,Electronics,Wearables,149.99,65.00,China,75,4.1
+P020,Blender Professional,Kitchen,Appliances,149.99,60.00,Germany,35,4.5

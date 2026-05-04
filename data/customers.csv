@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,country,city,age,gender,signup_date,loyalty_tier
+1001,Maria,Schmidt,maria.s@email.com,Germany,Berlin,34,Female,2021-03-15,Gold
+1002,James,Wilson,j.wilson@email.com,UK,London,28,Male,2022-01-20,Silver
+1003,Fatima,Hassan,f.hassan@email.com,Germany,Munich,41,Female,2020-11-05,Platinum
+1004,Luca,Bianchi,l.bianchi@email.com,Italy,Rome,55,Male,2019-06-12,Platinum
+1005,Emma,Johnson,e.johnson@email.com,USA,New York,26,Female,2023-02-28,Bronze
+1006,Mehmet,Yilmaz,m.yilmaz@email.com,Germany,Hamburg,38,Male,2021-08-17,Gold
+1007,Sophie,Müller,s.muller@email.com,Germany,Frankfurt,29,Female,2022-05-10,Silver
+1008,Andrei,Popescu,a.popescu@email.com,Romania,Bucharest,45,Male,2020-09-22,Gold
+1009,Yuki,Tanaka,y.tanaka@email.com,Japan,Tokyo,32,Female,2021-12-01,Silver
+1010,Carlos,Mendez,c.mendez@email.com,Spain,Madrid,48,Male,2019-03-30,Platinum
+1011,Anna,Kowalski,a.kowalski@email.com,Poland,Warsaw,36,Female,2022-07-14,Silver
+1012,Pierre,Dupont,p.dupont@email.com,France,Paris,52,Male,2020-04-08,Gold
+1013,Aisha,Okafor,a.okafor@email.com,Nigeria,Lagos,27,Female,2023-01-11,Bronze
+1014,Henrik,Larsson,h.larsson@email.com,Sweden,Stockholm,43,Male,2021-05-25,Gold
+1015,Priya,Sharma,p.sharma@email.com,India,Mumbai,31,Female,2022-09-03,Silver
+1016,Tom,Brown,t.brown@email.com,UK,Manchester,39,Male,2020-12-19,Gold
+1017,Laura,Garcia,l.garcia@email.com,Spain,Barcelona,24,Female,2023-03-07,Bronze
+1018,Klaus,Weber,k.weber@email.com,Germany,Berlin,57,Male,2019-01-14,Platinum
+1019,Nadia,Petrov,n.petrov@email.com,Russia,Moscow,33,Female,2021-10-28,Silver
+1020,Ahmed,Al-Rashid,a.rashid@email.com,UAE,Dubai,46,Male,2020-07-06,Gold

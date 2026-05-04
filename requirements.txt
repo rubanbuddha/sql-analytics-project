@@ -1,0 +1,8 @@
+# SQL Analytics Project — Dependencies
+# Install: pip install -r requirements.txt --prefer-binary
+
+pandas>=2.2.3
+matplotlib>=3.7.0
+openpyxl>=3.1.2
+pytest>=8.3.2
+pytest-cov>=5.0.0

@@ -1,0 +1,13 @@
+*.db
+*.sqlite
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+.coverage
+reports/charts/
+reports/*.xlsx
+.vscode/
+.idea/
+.DS_Store
